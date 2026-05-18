@@ -102,6 +102,8 @@ namespace Elramy_Hotel
             DesignListView();
             ClearLabels();
             DesignDateTimePicker();
+
+            this.Text = "Elramy Hotel";
         }
 
         private void txtEnterID_TextChanged(object sender, EventArgs e)
